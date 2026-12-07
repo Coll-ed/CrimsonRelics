@@ -1,0 +1,62 @@
+<Project Sdk="Godot.NET.Sdk/4.5.1">
+
+  <!--
+    CrimsonRelics —— 「猩红遗物」本地工程（源码级）
+
+    内容：一个二层事件（嵌在墙里的门 → 破败教堂 → 骷髅）+ 三件事件遗物。
+    本工程先落第一件遗物（吸血鬼的长牙）与骨架，其余同构追加。
+
+    依据（0.114 反编译）：
+      ModelDb.AllAbstractModelSubtypes  显式并入 ReflectionHelper.GetSubtypesInMods<AbstractModel>()
+                                        → 模组只要声明 RelicModel/EventModel 子类就会被收进模型库，无需注册
+      ModelId.Entry = StringHelper.Slugify(type.Name)   → 大写蛇形，如 VAMPIRES_FANG
+      RelicModel.Title = LocString("relics", Entry + ".title")
+      AbstractModel.ModifyBlockMultiplicative(...)       → 遗物可参与战斗钩子，可据此禁格挡
+
+    引用全部来自工作区 ..\_refs\，不触碰游戏安装目录。
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>true</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>CrimsonRelics</AssemblyName>
+    <RootNamespace>CrimsonRelics</RootNamespace>
+    <Version>0.1.0</Version>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <AppOutputBase>$(MSBuildProjectDirectory)\</AppOutputBase>
+    <PathMap>$(AppOutputBase)=.\</PathMap>
+    <GodotDisabledSourceGenerators>GodotPluginsInitializer</GodotDisabledSourceGenerators>
+    <NoWarn>$(NoWarn);MSB3270;CS8632;CS8600;CS8602;CS8604;CS8618;CS8625</NoWarn>
+    <DistDir>$(MSBuildProjectDirectory)\dist\CrimsonRelics</DistDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="sts2">
+      <HintPath>..\_refs\game\sts2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>..\_refs\game\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="GodotSharp">
+      <HintPath>..\_refs\game\GodotSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="StageToDist" AfterTargets="Build">
+    <MakeDir Directories="$(DistDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(DistDir)" ContinueOnError="WarnAndContinue" />
+    <Copy SourceFiles="$(TargetDir)$(TargetName).pdb" DestinationFolder="$(DistDir)" ContinueOnError="WarnAndContinue" />
+    <Message Text="[CrimsonRelics] 暂存 → $(DistDir)" Importance="high" />
+  </Target>
+
+</Project>

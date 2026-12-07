@@ -1,0 +1,30 @@
+{
+  "CRIMSON_CHAPEL.title": "Crimson Chapel",
+  "CRIMSON_CHAPEL.pages.INITIAL.title": "Crimson Chapel",
+  "CRIMSON_CHAPEL.pages.CHAPEL.title": "Choose, Choose",
+  "CRIMSON_CHAPEL.pages.LEAVE.title": "Crimson Chapel",
+  "CRIMSON_CHAPEL.pages.FANG.title": "The Vampire's Awakening",
+  "CRIMSON_CHAPEL.pages.CLOCK.title": "Time Stands Still",
+  "CRIMSON_CHAPEL.pages.HEART.title": "Faster, Faster Still",
+
+  "CRIMSON_CHAPEL.pages.INITIAL.description": "Past a bend, you find a [gold][jitter]door[/jitter][/gold] set into the wall. Something about it makes you [sine]crawl[/sine] — as if behind it waits [gold][fly_in]something that could change you[/fly_in][/gold].",
+
+  "CRIMSON_CHAPEL.pages.INITIAL.options.ENTER.title": "Push the door open",
+  "CRIMSON_CHAPEL.pages.INITIAL.options.ENTER.description": "Are you sure?",
+  "CRIMSON_CHAPEL.pages.INITIAL.options.LEAVE.title": "Leave",
+  "CRIMSON_CHAPEL.pages.INITIAL.options.LEAVE.description": "Nothing happens.",
+
+  "CRIMSON_CHAPEL.pages.CHAPEL.description": "The door opens onto a [yellow]ruined chapel[/yellow]. A skeleton lies among the pews, and on it you find: [color=#b00a16]a fang, impossibly sharp[/color]; a [jitter][color=#9c3b22]beating[/color] heart[/jitter]; and a [blue]grey pocket watch[/blue].",
+
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.FANG.title": "Drive the fang into yourself",
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.FANG.description": "This is not a good idea?",
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.CLOCK.title": "Take the pocket watch",
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.CLOCK.description": "A wise choice...",
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.HEART.title": "Take the heart",
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.HEART.description": "Feel life beating~",
+
+  "CRIMSON_CHAPEL.pages.LEAVE.description": "You trust your instincts. Soon the feeling fades, and you [sine]breathe easier[/sine].",
+  "CRIMSON_CHAPEL.pages.FANG.description": "You can feel it: [color=#b00a16]you thirst for [sine]blood[/sine][/color].",
+  "CRIMSON_CHAPEL.pages.CLOCK.description": "[blue]Someday, it will turn again.[/blue]",
+  "CRIMSON_CHAPEL.pages.HEART.description": "Your [jitter]heartbeat[/jitter] is syncing with it — [color=#9c3b22]faster[/color] and [red][jitter]faster[/jitter][/red]."
+}

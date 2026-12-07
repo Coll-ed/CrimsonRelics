@@ -1,0 +1,30 @@
+{
+  "CRIMSON_CHAPEL.title": "猩红礼拜堂",
+  "CRIMSON_CHAPEL.pages.INITIAL.title": "猩红礼拜堂",
+  "CRIMSON_CHAPEL.pages.CHAPEL.title": "抉择，抉择",
+  "CRIMSON_CHAPEL.pages.LEAVE.title": "猩红礼拜堂",
+  "CRIMSON_CHAPEL.pages.FANG.title": "吸血鬼的复苏",
+  "CRIMSON_CHAPEL.pages.CLOCK.title": "停滞的时间",
+  "CRIMSON_CHAPEL.pages.HEART.title": "快，再快点",
+
+  "CRIMSON_CHAPEL.pages.INITIAL.description": "在一个拐弯后，你看到一处嵌在墙壁的[gold][jitter]门[/jitter][/gold]。在门前你不由感到[sine]毛骨悚然[/sine]，前方似乎隐藏着[gold][fly_in]足以改变你的东西[/fly_in][/gold]。",
+
+  "CRIMSON_CHAPEL.pages.INITIAL.options.ENTER.title": "推门进入",
+  "CRIMSON_CHAPEL.pages.INITIAL.options.ENTER.description": "你确定吗",
+  "CRIMSON_CHAPEL.pages.INITIAL.options.LEAVE.title": "离开",
+  "CRIMSON_CHAPEL.pages.INITIAL.options.LEAVE.description": "无事发生",
+
+  "CRIMSON_CHAPEL.pages.CHAPEL.description": "推开门，你看到面前是[yellow]破败的教堂[/yellow]。环顾四周，你看到了一具骷髅。在骷髅身上，你发现了：[color=#b00a16]莫名锋利的长牙[/color]，一颗[jitter]依然在[color=#9c3b22]搏动[/color]的[color=#9c3b22]心脏[/color][/jitter]，以及一个[blue]灰蒙蒙的怀表[/blue]。",
+
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.FANG.title": "将长牙刺向自己",
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.FANG.description": "这并不是一个好主意？",
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.CLOCK.title": "拾取怀表",
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.CLOCK.description": "明智的选择...",
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.HEART.title": "握住心脏",
+  "CRIMSON_CHAPEL.pages.CHAPEL.options.HEART.description": "感受生命的跳动~",
+
+  "CRIMSON_CHAPEL.pages.LEAVE.description": "你很相信自己的直觉。不久，那个感觉就消失了，这让你[sine]松了口气[/sine]。",
+  "CRIMSON_CHAPEL.pages.FANG.description": "你感觉到，你[color=#b00a16]渴望着[sine]鲜血[/sine][/color]。",
+  "CRIMSON_CHAPEL.pages.CLOCK.description": "[blue]总有一次，它会再次转动。[/blue]",
+  "CRIMSON_CHAPEL.pages.HEART.description": "你的[jitter]心跳[/jitter]正在与它同步，[color=#9c3b22]越来越[/color][red][jitter]快[/jitter][/red]了。"
+}

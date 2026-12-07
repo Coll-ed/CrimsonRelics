@@ -1,0 +1,49 @@
+{
+  "workshopItemId": null,
+  "title": "猩红遗物 (Crimson Relics)",
+  "description": "新增一个事件「猩红礼拜堂」与三件事件遗物。\n\n【事件】猩红礼拜堂\n一层极小概率出现，二层小概率出现。门前推开进入后，可从骷髅身上取走三件遗物中的一件。\n\n【遗物】\n· 吸血鬼的长牙：你无法获得格挡，每次攻击回复等额生命值。\n· 搏动的心脏：当受到致死伤害时，扣除生命上限抵挡伤害。\n· 停滞的时钟：受到致死伤害时，将回滚游戏，每层只能使用一次。用过之后会变成「流动的秒表」，到达下一层重新凝固成停滞的时钟。\n\n事件正文带原版花字效果（悬浮、颤抖、渐变）。",
+  "visibility": "public",
+  "changeNote": null,
+  "tags": ["Mod"],
+  "dependencies": [],
+  "additionalPreviewImages": [],
+  "minBranch": null,
+  "maxBranch": null,
+  "update": {
+    "title": true,
+    "description": true,
+    "visibility": true,
+    "tags": true,
+    "dependencies": true,
+    "gameVersions": true,
+    "preview": true,
+    "additionalPreviews": true,
+    "content": true,
+    "forceContent": false,
+    "localized": true
+  },
+  "localized": {},
+  "exclude": [
+    ".sts2-workshop-uploader",
+    ".git",
+    ".github",
+    ".idea",
+    ".godot",
+    "bin",
+    "obj",
+    "*.csproj",
+    "*.sln",
+    "*.user",
+    "project.godot",
+    "export_presets.cfg",
+    "local.props",
+    "local.props.template"
+  ],
+  "openWorkshopAfterUpload": false,
+  "markdownConversion": {
+    "blockSpacing": "compact",
+    "softBreaks": "hard",
+    "inlineCode": "noparse",
+    "steamBbCodeHtmlBridge": true
+  }
+}

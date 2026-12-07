@@ -1,0 +1,12 @@
+{
+  "id": "CrimsonRelics",
+  "name": "猩红遗物 (Crimson Relics)",
+  "author": "Coll-ed",
+  "description": "在墙里发现一扇门，门后是破败的教堂与一具骷髅。骷髅身上留着三件东西：一柄长牙、一只停摆的怀表、一颗还在搏动的心脏。本模组加入一个二幕事件与三件事件遗物。A walled-in door, a ruined chapel, and three relics left on a skeleton.",
+  "version": "0.1.0",
+  "min_game_version": "0.114.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}

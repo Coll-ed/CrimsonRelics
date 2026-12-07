@@ -1,0 +1,14 @@
+# 构建产物：全部可从 src/ + assets/ 重建
+bin/
+obj/
+dist/
+pack/
+*.pck
+
+# Godot 导入缓存
+.godot/
+
+# 编辑器
+.vs/
+.idea/
+*.user

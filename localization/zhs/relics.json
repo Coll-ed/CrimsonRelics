@@ -1,0 +1,14 @@
+{
+  "VAMPIRES_FANG.title": "吸血鬼的长牙",
+  "VAMPIRES_FANG.description": "你无法获得格挡，每次攻击回复等额生命值。",
+  "VAMPIRES_FANG.flavor": "它不该这么锋利。",
+  "HEART_OF_PULSE.title": "搏动的心脏",
+  "HEART_OF_PULSE.description": "当受到致死伤害时，扣除生命上限抵挡伤害。",
+  "HEART_OF_PULSE.flavor": "它跳动的节奏，正在变成你的。",
+  "STALLED_CLOCK.title": "停滞的时钟",
+  "STALLED_CLOCK.description": "受到致死伤害时，将回滚游戏，每层只能使用一次。",
+  "STALLED_CLOCK.flavor": "总有一次，它会再次转动。",
+  "FLOWING_STOPWATCH.title": "流动的秒表",
+  "FLOWING_STOPWATCH.description": "时间已经倒转过一次。到达下一层时，它会重新凝固成停滞的时钟。",
+  "FLOWING_STOPWATCH.flavor": "指针还在走，只是不再为你停下。"
+}

@@ -1,0 +1,11 @@
+{
+  "VAMPIRES_FANG.title": "Vampire's Fang",
+  "VAMPIRES_FANG.description": "Whenever you deal damage, heal that much. At the start of combat, you cannot gain Block from cards.",
+  "VAMPIRES_FANG.flavor": "It should not be this sharp.",
+  "HEART_OF_PULSE.title": "Heart of Pulse",
+  "HEART_OF_PULSE.description": "When you would take fatal damage, you do not die: lose that much Max HP instead and keep 1 HP. Once your Max HP is down to 1, it can no longer save you.",
+  "HEART_OF_PULSE.flavor": "Its rhythm is becoming yours.",
+  "STALLED_CLOCK.title": "Stalled Clock",
+  "STALLED_CLOCK.description": "When you would die, time rewinds to the moment you entered this room. Unusable for the rest of this act; restored next act. Does nothing during the Time Eater fight.",
+  "STALLED_CLOCK.flavor": "Someday, it will turn again."
+}
